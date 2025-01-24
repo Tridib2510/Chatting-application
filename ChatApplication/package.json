@@ -12,5 +12,14 @@
   "dependencies": {
     "express": "^4.21.2",
     "socket.io": "^4.8.1"
-  }
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tridib2510/Chatting-application.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Tridib2510/Chatting-application/issues"
+  },
+  "homepage": "https://github.com/Tridib2510/Chatting-application#readme"
 }
